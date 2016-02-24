@@ -12,6 +12,6 @@
 
 ###probe settings
 [[https://raw.githubusercontent.com/rubienr/network-monitoring/master/docs/img/ping-config.jpg|alt=a ping probe setting]]
-[[https://raw.githubusercontent.com/rubienr/network-monitoring/master/docs/img/ping-config-profiles.jpg|alt=probe profiles]]
+[[https://raw.githubusercontent.com/rubienr/network-monitoring/master/docs/img/ping-cofig-profiles.jpg|alt=probe profiles]]
 [[https://raw.githubusercontent.com/rubienr/network-monitoring/master/docs/img/speedtest-net-config.jpg|alt=a speedtest.net probe setting]]
 [[https://raw.githubusercontent.com/rubienr/network-monitoring/master/docs/img/speedtest-net-closest-server.jpg|alt=speedtest.net - closest server]]
