@@ -7,7 +7,7 @@
 [[https://raw.githubusercontent.com/rubienr/network-monitoring/master/docs/img/probes-vs-host.jpg|alt=pie charts]]
 
 ### line charts with time window
-[[https://raw.githubusercontent.com/rubienr/network-monitoring/master/docs/img/avd-ping-duration.jpg|alt=ping delay]]
+[[https://raw.githubusercontent.com/rubienr/network-monitoring/master/docs/img/avg-ping-duration.jpg|alt=ping delay]]
 [[https://raw.githubusercontent.com/rubienr/network-monitoring/master/docs/img/download-throughput.jpg|alt=throughput]]
 
 ### ping probe settings
